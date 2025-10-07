@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <title>Responsive Image Gallery</title>
+</head>
+<body>
+<header>
+  <h1>Responsive Image Gallery</h1>
+</header>
+
+<div class="filters">
+  <button class="active" data-filter="all">All</button>
+  <button data-filter="nature">Nature</button>
+  <button data-filter="city">City</button>
+  <button data-filter="animals">Animals</button>
+</div>
+
+<div class="gallery">
+  <div class="gallery-item" data-category="nature"><img src="https://picsum.photos/id/1018/400/300" alt=""></div>
+  <div class="gallery-item" data-category="city"><img src="https://picsum.photos/id/1015/400/300" alt=""></div>
+  <div class="gallery-item" data-category="animals"><img src="https://picsum.photos/id/1025/400/300" alt=""></div>
+  <div class="gallery-item" data-category="nature"><img src="https://picsum.photos/id/1020/400/300" alt=""></div>
+  <div class="gallery-item" data-category="city"><img src="https://picsum.photos/id/1031/400/300" alt=""></div>
+  <div class="gallery-item" data-category="animals"><img src="https://picsum.photos/id/237/400/300" alt=""></div>
+</div>
+
+<div class="lightbox">
+  <span class="close">&times;</span>
+  <span class="prev">&#10094;</span>
+  <img src="" alt="">
+  <span class="next">&#10095;</span>
+</div>
+    <script src="app.js"></script>
+</body>
+</html>

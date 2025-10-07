@@ -1,0 +1,107 @@
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    background: #bbb3b3;
+  }
+
+  header {
+    text-align: center;
+    padding: 20px;
+  }
+
+  .filters {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .filters button {
+    background: #e1cbcb;
+    border: 1px solid #e5b3b3;
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+  }
+
+  .filters button:hover,
+  .filters button.active {
+    background: #333;
+    color: white;
+  }
+
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .gallery-item {
+    overflow: hidden;
+    position: relative;
+    border-radius: 10px;
+  }
+
+  .gallery-item img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    transition: transform 0.4s ease, filter 0.4s ease;
+  }
+
+  .gallery-item:hover img {
+    transform: scale(1.1);
+    filter: brightness(0.8);
+  }
+
+  .lightbox {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    padding: 50px;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.9);
+  }
+
+  .lightbox img {
+    display: block;
+    margin: auto;
+    max-width: 90%;
+    max-height: 80vh;
+  }
+
+  .close, .prev, .next {
+    position: absolute;
+    top: 50%;
+    color: white;
+    font-size: 2em;
+    cursor: pointer;
+    padding: 10px;
+    transform: translateY(-50%);
+    transition: color 0.3s ease;
+  }
+
+  .close {
+    top: 20px;
+    right: 30px;
+    font-size: 2em;
+  }
+
+  .prev { left: 30px; }
+  .next { right: 30px; }
+
+  .close:hover,
+  .prev:hover,
+  .next:hover {
+    color: #f39c12;
+  }
+
+  @media (max-width: 600px) {
+    .filters button { padding: 8px 10px; }
+    .prev, .next { font-size: 1.5em; }
+  }
